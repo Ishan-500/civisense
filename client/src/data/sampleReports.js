@@ -1,0 +1,80 @@
+export const sampleReports = [
+  {
+    _id: '1',
+    title: 'Dangerous pothole on Main Street near Roosevelt Elementary',
+    description: 'Large pothole (approx 3ft x 2ft) has developed in the right lane of Main Street, 50 yards before the school crosswalk. Multiple vehicles have sustained tire damage. Parents are concerned about safety during school pickup/dropoff times. City crews have been notified but no action taken yet.',
+    priority: 'High',
+    location: { lat: 40.7128, lng: -74.0060 },
+    upvotes: 47,
+    downvotes: 2,
+    status: 'In Progress',
+    createdAt: '2024-01-15T10:30:00Z',
+    department: 'Public Works',
+    reporter: 'Sarah Martinez'
+  },
+  {
+    _id: '2', 
+    title: 'Broken streetlight creating safety hazard on Oak Avenue',
+    description: 'Streetlight pole #OA-247 has been non-functional for 3 weeks. The area between Oak Ave and Pine St is completely dark at night, making it unsafe for pedestrians and cyclists. Several residents have reported feeling unsafe walking in this area after dark.',
+    priority: 'Medium',
+    location: { lat: 40.7589, lng: -73.9851 },
+    upvotes: 28,
+    downvotes: 1,
+    status: 'Scheduled',
+    createdAt: '2024-01-14T16:45:00Z',
+    department: 'Electrical Services',
+    reporter: 'Mike Rodriguez'
+  },
+  {
+    _id: '3',
+    title: 'Vandalism at Community Recreation Center',
+    description: 'Extensive graffiti appeared on the south wall of the Community Recreation Center over the weekend. The vandalism covers approximately 200 sq ft and includes inappropriate language visible to children using the playground. Parks department has been contacted.',
+    priority: 'Low',
+    location: { lat: 40.7505, lng: -73.9934 },
+    upvotes: 15,
+    downvotes: 3,
+    status: 'Resolved',
+    createdAt: '2024-01-13T09:15:00Z',
+    department: 'Parks & Recreation',
+    reporter: 'Jennifer Liu'
+  },
+  {
+    _id: '4',
+    title: 'Overflowing waste containers in Riverside Park',
+    description: 'All 6 trash receptacles along the main walking path are overflowing. Garbage is scattered by wind and attracting rodents. The situation has persisted for over a week and is creating unsanitary conditions for park visitors and nearby residents.',
+    priority: 'Medium',
+    location: { lat: 40.7829, lng: -73.9654 },
+    upvotes: 34,
+    downvotes: 0,
+    status: 'In Progress',
+    createdAt: '2024-01-12T14:20:00Z',
+    department: 'Sanitation',
+    reporter: 'David Kim'
+  },
+  {
+    _id: '5',
+    title: 'Severe sidewalk damage creating accessibility issues',
+    description: 'Sidewalk in front of 123 Elm Street has multiple large cracks and uneven sections that make it impassable for wheelchairs and dangerous for elderly pedestrians. Three people have reported tripping in the past month. The damage appears to be caused by tree root growth.',
+    priority: 'High',
+    location: { lat: 40.7282, lng: -74.0776 },
+    upvotes: 52,
+    downvotes: 1,
+    status: 'Under Review',
+    createdAt: '2024-01-11T11:00:00Z',
+    department: 'Public Works',
+    reporter: 'Maria Garcia'
+  },
+  {
+    _id: '6',
+    title: 'Malfunctioning traffic signal at busy intersection',
+    description: 'Traffic light at the intersection of 5th Avenue and Commerce Street is stuck on flashing red in all directions. This is causing significant traffic delays during rush hour and creating potential safety hazards. Police have been directing traffic manually since 7 AM.',
+    priority: 'High',
+    location: { lat: 40.7589, lng: -74.0020 },
+    upvotes: 73,
+    downvotes: 0,
+    status: 'Emergency Response',
+    createdAt: '2024-01-16T07:45:00Z',
+    department: 'Traffic Management',
+    reporter: 'Robert Thompson'
+  }
+];
